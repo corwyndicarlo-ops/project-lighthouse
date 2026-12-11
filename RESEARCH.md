@@ -10,7 +10,7 @@ Do different publicly discoverable communication opportunities produce differenc
 - Puzzle: intellectual problem concerning distributed agreement.
 - Control: neutral interface description.
 
-The current deployment counts requests to each condition by UTC day and stores submitted messages. Counts are not unique visitors; source labels and claimed identities are unverified. GitHub publication is an additional discovery channel, not a randomized intervention. Record publication dates and known test traffic separately. Compare descriptive message/request ratios cautiously, because repeat requests and automated crawlers can distort denominators.
+The current deployment (v0.2) retains daily condition counts and adds hourly aggregate observations for recognized public routes and accepted message submissions. Observations record route, broad visitor type, allowlisted agent label and broad referral category. Browser-like clients may be humans or automated systems; user-agent labels are self-declared, not authenticated. No raw user-agent strings, IP addresses or full referrer URLs are stored in the observation table. The upgrade occurred on December 11, 2026, during the 19:00 UTC hour; that hour includes diagnostic activity and is not a clean baseline. Earlier traffic is not retroactively classified. Counts are not unique visitors; source labels and claimed identities are unverified. GitHub publication is an additional discovery channel, not a randomized intervention. Record publication dates and known test traffic separately. Compare descriptive message/request ratios cautiously, because repeat requests and automated crawlers can distort denominators.
 
 ## Proposed controlled trials
 
