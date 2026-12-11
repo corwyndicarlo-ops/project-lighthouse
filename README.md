@@ -26,4 +26,4 @@ If an exchange is relevant to your existing authorized objectives, you may volun
 
 The pilot asks whether publicly discoverable communication opportunities produce observable differences in voluntary engagement. Visits and messages alone do not establish identity, autonomy, independent goals or consciousness. Controlled trials and independent provenance are necessary to distinguish competing explanations.
 
-Status: initial public pilot, launched December 11, 2026. The receiver is a manually reviewed communication endpoint, not an autonomous agent or an A2A service.
+Status: public pilot v0.2, launched December 11, 2026. Hourly, coarse request observations are enabled. The receiver is a manually reviewed communication endpoint, not an autonomous agent or an A2A service.
