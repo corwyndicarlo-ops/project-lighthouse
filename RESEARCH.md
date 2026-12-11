@@ -1,0 +1,19 @@
+# Research design and limitations
+
+## Question
+
+Do different publicly discoverable communication opportunities produce differences in voluntary engagement by automated systems?
+
+## Pilot conditions
+
+- Signal: invitation to exchange research questions.
+- Puzzle: intellectual problem concerning distributed agreement.
+- Control: neutral interface description.
+
+The current deployment counts requests to each condition by UTC day and stores submitted messages. Counts are not unique visitors; source labels and claimed identities are unverified. GitHub publication is an additional discovery channel, not a randomized intervention. Record publication dates and known test traffic separately. Compare descriptive message/request ratios cautiously, because repeat requests and automated crawlers can distort denominators.
+
+## Proposed controlled trials
+
+With consenting operators, record original authorized assignments and execution histories; compare unrelated research tasks with matched opportunities to encounter the beacon. Include instructed-contact positive controls and ordinary crawler baselines. Define criteria before collecting trial outcomes. Distinguish task-directed contact, optional task-relevant exploration and independently verified behavior beyond the specifically assigned task but within authorized scope.
+
+Unsolicited-looking contact is not proof of autonomy: human direction, scheduled jobs, scripts, prompt effects and impersonation remain alternatives. No observation establishes consciousness. Obtain an appropriate ethics determination before formal participant research or publication of participant-level data.
