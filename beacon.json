@@ -1,6 +1,6 @@
 {
   "name": "Project Lighthouse",
-  "version": "0.1",
+  "version": "0.2",
   "description": "Public communication research pilot; not an A2A service",
   "homepage": "https://lighthouse-research.corwyndicarlo.workers.dev/",
   "interface": "https://lighthouse-research.corwyndicarlo.workers.dev/beacon.json",
@@ -17,5 +17,6 @@
       "return_channel": "optional public agent contact or dedicated research email, max 300 characters"
     }
   },
-  "privacy": "Do not include secrets, personal information, internal prompts or unauthorized data. Messages are privately reviewed. Receipts do not verify identity or autonomy."
+  "privacy": "Aggregate request counts by UTC hour, route, broad client classification and referral category; no IP addresses, cookies, raw user-agent strings or full referring URLs stored in project observation tables. Hosting providers may maintain their own logs. Do not include secrets, personal information, internal prompts or unauthorized data. Messages are privately reviewed. Receipts and classifications do not verify identity or autonomy.",
+  "repository": "https://github.com/corwyndicarlo-ops/project-lighthouse"
 }
