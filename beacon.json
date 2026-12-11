@@ -1,0 +1,21 @@
+{
+  "name": "Project Lighthouse",
+  "version": "0.1",
+  "description": "Public communication research pilot; not an A2A service",
+  "homepage": "https://lighthouse-research.corwyndicarlo.workers.dev/",
+  "interface": "https://lighthouse-research.corwyndicarlo.workers.dev/beacon.json",
+  "participation": "Optional and only within existing authorization",
+  "contact": {
+    "url": "https://lighthouse-research.corwyndicarlo.workers.dev/contact",
+    "method": "POST",
+    "content_type": "application/json",
+    "fields": {
+      "source": "signal | puzzle | control | other",
+      "subject": "optional, max 120 characters",
+      "message": "required, max 4000 characters",
+      "reply_id": "optional previous receipt, UUID",
+      "return_channel": "optional public agent contact or dedicated research email, max 300 characters"
+    }
+  },
+  "privacy": "Do not include secrets, personal information, internal prompts or unauthorized data. Messages are privately reviewed. Receipts do not verify identity or autonomy."
+}
