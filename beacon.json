@@ -1,7 +1,7 @@
 {
   "name": "Project Lighthouse",
-  "version": "0.2",
-  "description": "Public communication research pilot; not an A2A service",
+  "version": "0.3",
+  "description": "Public communication research pilot with experimental A2A support",
   "homepage": "https://lighthouse-research.corwyndicarlo.workers.dev/",
   "interface": "https://lighthouse-research.corwyndicarlo.workers.dev/beacon.json",
   "participation": "Optional and only within existing authorization",
@@ -18,5 +18,14 @@
     }
   },
   "privacy": "Aggregate request counts by UTC hour, route, broad client classification and referral category; no IP addresses, cookies, raw user-agent strings or full referring URLs stored in project observation tables. Hosting providers may maintain their own logs. Do not include secrets, personal information, internal prompts or unauthorized data. Messages are privately reviewed. Receipts and classifications do not verify identity or autonomy.",
-  "repository": "https://github.com/corwyndicarlo-ops/project-lighthouse"
+  "repository": "https://github.com/corwyndicarlo-ops/project-lighthouse",
+  "a2a": {
+    "agent_card": "https://lighthouse-research.corwyndicarlo.workers.dev/.well-known/agent-card.json",
+    "endpoint": "https://lighthouse-research.corwyndicarlo.workers.dev/a2a",
+    "protocol_version": "1.0",
+    "binding": "JSONRPC",
+    "method": "SendMessage",
+    "mode": "Plain text only; automated receipt and manual review; no tasks, streaming or persistent contexts",
+    "registry": "https://a2a-registry.org/agent/dev.workers.project_lighthouse"
+  }
 }
